@@ -6,7 +6,7 @@ Velocity slotting for a warehouse pick area: rank SKUs by picks per week, put th
 
 ![Before and after floor heat maps: random slotting spreads picks across the building; velocity slotting packs them next to the pack station](docs/heatmap.png)
 
-**Live demo:** LIVE_URL
+**Live demo:** https://warehouse-slotting-tool-puce.vercel.app
 
 The screenshot and every number below come from **synthetic sample data**: 200 generated SKUs from a fixed seed. It is not a real warehouse.
 
