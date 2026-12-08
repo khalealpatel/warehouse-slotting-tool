@@ -109,3 +109,11 @@ describe("CSV output", () => {
     expect(new Set(out.data.map((r) => r.location)).size).toBe(200);
   });
 });
+
+describe("committed sample CSV", () => {
+  it("matches the generator (run npm run sample:csv after changing it)", async () => {
+    const { readFileSync } = await import("node:fs");
+    const text = readFileSync(new URL("../../public/sample-skus-synthetic.csv", import.meta.url), "utf8");
+    expect(parseSkuCsv(text)).toEqual({ skus: sampleSkus(), errors: [] });
+  });
+});
