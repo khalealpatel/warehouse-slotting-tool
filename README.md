@@ -8,6 +8,8 @@ Velocity slotting for a warehouse pick area: rank SKUs by picks per week, put th
 
 **Live demo:** https://warehouse-slotting-tool-puce.vercel.app
 
+**On my portfolio:** [khalealpatel.com/projects/warehouse-slotting](https://khalealpatel.com/projects/warehouse-slotting)
+
 The screenshot and every number below come from **synthetic sample data**: 200 generated SKUs from a fixed seed. It is not a real warehouse.
 
 ## Quickstart
